@@ -43,4 +43,4 @@ Note:
 * the `security.default.name` is the name of the API key parameter as defined by your API service
 * only properties defined in the OpenAPI Security Scheme definition are allowed.  Any additional properties will invalidate the WNM
 
-Of course, always ensure your WNM is valid (see <<Validate a WIS2 Notification Message>> for more information).
+Of course, always ensure your WNM is valid (see <<_validating_a_wmo_core_metadata_profile_record>> for more information).
